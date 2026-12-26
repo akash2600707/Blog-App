@@ -1,8 +1,9 @@
-Blog Site with Node.js, Express, and MongoDB
-Welcome to our Blog Site, a full-stack web application built using Node.js, Express, and MongoDB. This project provides a platform where users can create, edit, and view blog posts. It includes user authentication, session management, and MongoDB integration for data storage.
+# Blog App — Personal Full-stack Demo
+
+A personal portfolio project built using Node.js, Express, MongoDB and EJS. This project provides a platform where users can create, edit, and view blog posts. It includes user authentication, session management, and MongoDB integration for data storage.
 
 Features:
-User Authentication: Secure user authentication using Passport.js with a local strategy.
+User Authentication: Local authentication using Passport.js. This is a demonstration project, not an independently security-audited production service.
 Session Management: Utilizes Express sessions to manage user sessions.
 Database Integration: MongoDB database integration for storing blog posts and user data.
 CRUD Operations: Allows users to create, read, update, and delete their blog posts.
